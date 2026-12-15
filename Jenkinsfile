@@ -4,9 +4,9 @@ pipeline {
     }
 
     environment {
-        IMAGE_NAME = 'shantdocker01/jenkins-cicd-project'
+        IMAGE_NAME = 'my-dockerhub-username/jenkins-cicd-project'
         IMAGE_TAG = "${BUILD_NUMBER}"
-        DEPLOY_HOST = '172.31.36.201'
+        DEPLOY_HOST = 'deploy-private-ip'
         CONTAINER_NAME = 'jenkins-app'
     }
 
